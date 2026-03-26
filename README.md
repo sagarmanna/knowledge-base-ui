@@ -46,10 +46,7 @@ npm install
 npm run dev
 ```
 
-## 🔗 Live Demo
+🔗 Live Demo
 
-(Optional)
+ https://knowledge-base-ui-one.vercel.app/
 
-## ✨ Author
-
-Your Name
